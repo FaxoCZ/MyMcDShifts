@@ -1,0 +1,8 @@
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+.env
+# MyMcD login/profile data should never be committed
+playwright/.auth/
